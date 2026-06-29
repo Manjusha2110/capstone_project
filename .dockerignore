@@ -1,0 +1,14 @@
+newvenv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.git/
+.gitignore
+
+documents/
+vectorstore/
+
+.env

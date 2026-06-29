@@ -1,0 +1,10 @@
+.env
+venv/
+newvenv/
+__pycache__/
+*.pyc
+vectorstore/
+documents/
+.vscode/
+.idea/
+*.log
